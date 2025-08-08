@@ -35,3 +35,9 @@ To run the server use the following command:
 ```bash
 uvicorn <file>:<app> --workers 4 --no-access-log
 ```
+
+## Benchmark
+To benchmark the implementation use:
+```
+wrk -t1 -c16 -d5s http://localhost:8000/fibonacci/10
+```
